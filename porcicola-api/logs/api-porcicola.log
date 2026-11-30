@@ -1,0 +1,631 @@
+2026-11-29 22:12:13 [main] INFO  com.porcicola.api.ApiApplication - Starting ApiApplication using Java 25.0.5.1 with PID 27416 (C:\Users\dm438\Downloads\porcicola-api\porcicola-api\target\classes started by dm438 in C:\Users\dm438\Downloads\porcicola-api\porcicola-api)
+2026-11-29 22:12:13 [main] DEBUG com.porcicola.api.ApiApplication - Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-11-29 22:12:13 [main] INFO  com.porcicola.api.ApiApplication - No active profile set, falling back to 1 default profile: "default"
+2026-11-29 22:12:14 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-11-29 22:12:14 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-11-29 22:12:14 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-29 22:12:14 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 857 ms
+2026-11-29 22:12:14 [main] INFO  o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-11-29 22:12:14 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-11-29 22:12:14 [main] INFO  com.porcicola.api.ApiApplication - Started ApiApplication in 1.608 seconds (process running for 1.897)
+2026-11-29 22:16:16 [http-nio-8081-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-29 22:16:16 [http-nio-8081-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-11-29 22:16:16 [http-nio-8081-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-11-29 22:16:16 [http-nio-8081-exec-5] ERROR c.p.a.e.GlobalExceptionHandler - Error interno: No static resource favicon.ico for request '/favicon.ico'.
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico for request '/favicon.ico'.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:527)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:50)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1001)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:890)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:872)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:164)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:347)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:411)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1308)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2202)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:947)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2026-11-29 22:16:16 [http-nio-8081-exec-6] INFO  c.p.api.controller.CrudController - GET /api/granja page=0 size=10 q=null
+2026-11-29 22:16:16 [http-nio-8081-exec-6] INFO  c.porcicola.api.service.CrudService - Listando granja - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:16:16 [http-nio-8081-exec-6] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id_granja", "nombre", "ubicacion", "telefono", "fecha_registro" FROM public."granja" ORDER BY "id_granja" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:17:24 [http-nio-8081-exec-8] INFO  c.p.api.controller.CrudController - POST /api/granja
+2026-11-29 22:17:24 [http-nio-8081-exec-8] DEBUG c.p.api.repository.CrudRepository - SQL: INSERT INTO public."granja" ("nombre", "ubicacion", "telefono", "fecha_registro") VALUES (?, ?, ?, ?) RETURNING "id_granja", "nombre", "ubicacion", "telefono", "fecha_registro" | args=[Pablo, calee 11, 3232323232, 2026-11-29]
+2026-11-29 22:17:24 [http-nio-8081-exec-8] INFO  c.porcicola.api.service.CrudService - Registro creado en granja con id 2
+2026-11-29 22:17:24 [http-nio-8081-exec-3] INFO  c.p.api.controller.CrudController - GET /api/granja page=0 size=10 q=null
+2026-11-29 22:17:24 [http-nio-8081-exec-3] INFO  c.porcicola.api.service.CrudService - Listando granja - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:17:24 [http-nio-8081-exec-3] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id_granja", "nombre", "ubicacion", "telefono", "fecha_registro" FROM public."granja" ORDER BY "id_granja" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:05 [http-nio-8081-exec-1] INFO  c.p.api.controller.CrudController - GET /api/lotes page=0 size=10 q=null
+2026-11-29 22:22:05 [http-nio-8081-exec-1] INFO  c.porcicola.api.service.CrudService - Listando lotes - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:05 [http-nio-8081-exec-1] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id_lote", "id_granja", "nombre", "tipo", "capacidad", "estado", "fecha_ingreso" FROM public."lotes" ORDER BY "id_lote" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:06 [http-nio-8081-exec-2] INFO  c.p.api.controller.CrudController - GET /api/animal page=0 size=10 q=null
+2026-11-29 22:22:06 [http-nio-8081-exec-2] INFO  c.porcicola.api.service.CrudService - Listando animal - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:06 [http-nio-8081-exec-2] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id_animal", "id_lote", "nombre", "especie", "raza", "genero", "fecha_nacimiento", "peso_actual", "estado", "fecha_registro" FROM public."animal" ORDER BY "id_animal" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:08 [http-nio-8081-exec-9] INFO  c.p.api.controller.CrudController - GET /api/inventario page=0 size=10 q=null
+2026-11-29 22:22:08 [http-nio-8081-exec-9] INFO  c.porcicola.api.service.CrudService - Listando inventario - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:08 [http-nio-8081-exec-9] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "nombre", "raza", "sexo", "fecha_nacimiento", "peso", "estado", "ubicacion", "estado_reproductivo", "estado_reproductivo_id", "padre", "madre", "fecha_ingreso", "observaciones", "created_at", "updated_at" FROM public."inventario" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:08 [http-nio-8081-exec-9] ERROR c.p.a.e.GlobalExceptionHandler - Error interno: PreparedStatementCallback; bad SQL grammar [SELECT "id", "nombre", "raza", "sexo", "fecha_nacimiento", "peso", "estado", "ubicacion", "estado_reproductivo", "estado_reproductivo_id", "padre", "madre", "fecha_ingreso", "observaciones", "created_at", "updated_at" FROM public."inventario" ORDER BY "id" LIMIT ? OFFSET ?]
+org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [SELECT "id", "nombre", "raza", "sexo", "fecha_nacimiento", "peso", "estado", "ubicacion", "estado_reproductivo", "estado_reproductivo_id", "padre", "madre", "fecha_ingreso", "observaciones", "created_at", "updated_at" FROM public."inventario" ORDER BY "id" LIMIT ? OFFSET ?]
+	at org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:134)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:102)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:111)
+	at org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1550)
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:689)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:732)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:757)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:825)
+	at com.porcicola.api.repository.CrudRepository.findAll(CrudRepository.java:46)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:135)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:738)
+	at com.porcicola.api.repository.CrudRepository$$SpringCGLIB$$0.findAll(<generated>)
+	at com.porcicola.api.service.CrudService.listar(CrudService.java:59)
+	at com.porcicola.api.controller.CrudController.listar(CrudController.java:61)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:938)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:857)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1001)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:890)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:872)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:164)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:347)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:411)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1308)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2202)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:947)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: org.postgresql.util.PSQLException: ERROR: no existe la columna «estado_reproductivo»
+  Position: 91
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2993)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2656)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:446)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:140)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.springframework.jdbc.core.JdbcTemplate.lambda$query$0(JdbcTemplate.java:738)
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:670)
+	... 58 common frames omitted
+2026-11-29 22:22:08 [http-nio-8081-exec-6] INFO  c.p.api.controller.CrudController - GET /api/historial-pesos page=0 size=10 q=null
+2026-11-29 22:22:08 [http-nio-8081-exec-6] INFO  c.porcicola.api.service.CrudService - Listando historial-pesos - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:08 [http-nio-8081-exec-6] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "animal_id", "peso", "fecha_registro", "created_at", "updated_at" FROM public."historial_pesos" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:09 [http-nio-8081-exec-8] INFO  c.p.api.controller.CrudController - GET /api/estados-reproductivos page=0 size=10 q=null
+2026-11-29 22:22:09 [http-nio-8081-exec-8] INFO  c.porcicola.api.service.CrudService - Listando estados-reproductivos - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:09 [http-nio-8081-exec-8] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "nombre", "descripcion", "activo" FROM public."estados_reproductivos" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:10 [http-nio-8081-exec-3] INFO  c.p.api.controller.CrudController - GET /api/usuarios page=0 size=10 q=null
+2026-11-29 22:22:10 [http-nio-8081-exec-3] INFO  c.porcicola.api.service.CrudService - Listando usuarios - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:10 [http-nio-8081-exec-3] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "nombre", "email", "rol_id", "rol_nombre", "telefono", "cargo", "estado", "ultimo_acceso", "created_at" FROM public."usuarios" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:11 [http-nio-8081-exec-1] INFO  c.p.api.controller.CrudController - GET /api/roles page=0 size=10 q=null
+2026-11-29 22:22:11 [http-nio-8081-exec-1] INFO  c.porcicola.api.service.CrudService - Listando roles - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:11 [http-nio-8081-exec-1] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "nombre", "estado", "permisos"::text AS "permisos", "updated_at" FROM public."roles" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:12 [http-nio-8081-exec-4] INFO  c.p.api.controller.CrudController - GET /api/reproductividad page=0 size=10 q=null
+2026-11-29 22:22:12 [http-nio-8081-exec-4] INFO  c.porcicola.api.service.CrudService - Listando reproductividad - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:12 [http-nio-8081-exec-4] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "animal_id", "tipo_evento_id", "fecha", "descripcion", "resultado", "proximo_evento", "created_at", "updated_at" FROM public."reproductividad" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:13 [http-nio-8081-exec-5] INFO  c.p.api.controller.CrudController - GET /api/tratamientos page=0 size=10 q=null
+2026-11-29 22:22:13 [http-nio-8081-exec-5] INFO  c.porcicola.api.service.CrudService - Listando tratamientos - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:13 [http-nio-8081-exec-5] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "animal_id", "tipo", "medicamento", "dosis", "veterinario", "fecha_aplicacion", "proxima_fecha", "estado", "updated_by", "created_at", "updated_at" FROM public."tratamientos" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:13 [http-nio-8081-exec-5] ERROR c.p.a.e.GlobalExceptionHandler - Error interno: PreparedStatementCallback; bad SQL grammar [SELECT "id", "animal_id", "tipo", "medicamento", "dosis", "veterinario", "fecha_aplicacion", "proxima_fecha", "estado", "updated_by", "created_at", "updated_at" FROM public."tratamientos" ORDER BY "id" LIMIT ? OFFSET ?]
+org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [SELECT "id", "animal_id", "tipo", "medicamento", "dosis", "veterinario", "fecha_aplicacion", "proxima_fecha", "estado", "updated_by", "created_at", "updated_at" FROM public."tratamientos" ORDER BY "id" LIMIT ? OFFSET ?]
+	at org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:134)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:102)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:111)
+	at org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1550)
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:689)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:732)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:757)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:825)
+	at com.porcicola.api.repository.CrudRepository.findAll(CrudRepository.java:46)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:135)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:738)
+	at com.porcicola.api.repository.CrudRepository$$SpringCGLIB$$0.findAll(<generated>)
+	at com.porcicola.api.service.CrudService.listar(CrudService.java:59)
+	at com.porcicola.api.controller.CrudController.listar(CrudController.java:61)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:938)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:857)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1001)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:890)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:872)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:164)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:347)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:411)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1308)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2202)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:947)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: org.postgresql.util.PSQLException: ERROR: no existe la columna «updated_by»
+  Hint: Probablemente quiera hacer referencia a la columna «tratamientos.updated_at».
+  Position: 121
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2993)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2656)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:446)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:140)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.springframework.jdbc.core.JdbcTemplate.lambda$query$0(JdbcTemplate.java:738)
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:670)
+	... 58 common frames omitted
+2026-11-29 22:22:14 [http-nio-8081-exec-9] INFO  c.p.api.controller.CrudController - GET /api/dietas page=0 size=10 q=null
+2026-11-29 22:22:14 [http-nio-8081-exec-9] INFO  c.porcicola.api.service.CrudService - Listando dietas - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:14 [http-nio-8081-exec-9] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "animal_id", "animal_nombre", "alimento", "cantidad_manana", "cantidad_tarde", "estado", "created_at", "updated_at" FROM public."dietas" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:18 [http-nio-8081-exec-6] INFO  c.p.api.controller.CrudController - GET /api/almacen page=0 size=10 q=null
+2026-11-29 22:22:18 [http-nio-8081-exec-6] INFO  c.porcicola.api.service.CrudService - Listando almacen - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:18 [http-nio-8081-exec-6] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "nombre", "tipo", "categoria", "cantidad", "unidad", "precio_compra", "precio_venta", "stock_minimo", "ubicacion", "proveedor", "fecha_vencimiento", "lote", "estado", "created_at", "updated_at" FROM public."almacen" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:19 [http-nio-8081-exec-7] INFO  c.p.api.controller.CrudController - GET /api/usuarios page=0 size=10 q=null
+2026-11-29 22:22:19 [http-nio-8081-exec-7] INFO  c.porcicola.api.service.CrudService - Listando usuarios - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:19 [http-nio-8081-exec-7] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "nombre", "email", "rol_id", "rol_nombre", "telefono", "cargo", "estado", "ultimo_acceso", "created_at" FROM public."usuarios" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:20 [http-nio-8081-exec-8] INFO  c.p.api.controller.CrudController - GET /api/roles page=0 size=10 q=null
+2026-11-29 22:22:20 [http-nio-8081-exec-8] INFO  c.porcicola.api.service.CrudService - Listando roles - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:20 [http-nio-8081-exec-8] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "nombre", "estado", "permisos"::text AS "permisos", "updated_at" FROM public."roles" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:22 [http-nio-8081-exec-3] INFO  c.p.api.controller.CrudController - GET /api/usuarios page=0 size=10 q=null
+2026-11-29 22:22:22 [http-nio-8081-exec-3] INFO  c.porcicola.api.service.CrudService - Listando usuarios - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:22 [http-nio-8081-exec-3] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "nombre", "email", "rol_id", "rol_nombre", "telefono", "cargo", "estado", "ultimo_acceso", "created_at" FROM public."usuarios" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:29 [http-nio-8081-exec-10] INFO  c.p.api.controller.CrudController - GET /api/granja page=0 size=10 q=null
+2026-11-29 22:22:29 [http-nio-8081-exec-10] INFO  c.porcicola.api.service.CrudService - Listando granja - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:29 [http-nio-8081-exec-10] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id_granja", "nombre", "ubicacion", "telefono", "fecha_registro" FROM public."granja" ORDER BY "id_granja" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:30 [http-nio-8081-exec-1] INFO  c.p.api.controller.CrudController - GET /api/almacen page=0 size=10 q=null
+2026-11-29 22:22:30 [http-nio-8081-exec-1] INFO  c.porcicola.api.service.CrudService - Listando almacen - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:30 [http-nio-8081-exec-1] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "nombre", "tipo", "categoria", "cantidad", "unidad", "precio_compra", "precio_venta", "stock_minimo", "ubicacion", "proveedor", "fecha_vencimiento", "lote", "estado", "created_at", "updated_at" FROM public."almacen" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:30 [http-nio-8081-exec-4] INFO  c.p.api.controller.CrudController - GET /api/roles page=0 size=10 q=null
+2026-11-29 22:22:30 [http-nio-8081-exec-4] INFO  c.porcicola.api.service.CrudService - Listando roles - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:30 [http-nio-8081-exec-4] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "nombre", "estado", "permisos"::text AS "permisos", "updated_at" FROM public."roles" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:30 [http-nio-8081-exec-2] INFO  c.p.api.controller.CrudController - GET /api/lotes page=0 size=10 q=null
+2026-11-29 22:22:30 [http-nio-8081-exec-2] INFO  c.porcicola.api.service.CrudService - Listando lotes - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:30 [http-nio-8081-exec-2] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id_lote", "id_granja", "nombre", "tipo", "capacidad", "estado", "fecha_ingreso" FROM public."lotes" ORDER BY "id_lote" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:31 [http-nio-8081-exec-5] INFO  c.p.api.controller.CrudController - GET /api/animal page=0 size=10 q=null
+2026-11-29 22:22:31 [http-nio-8081-exec-5] INFO  c.porcicola.api.service.CrudService - Listando animal - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:31 [http-nio-8081-exec-5] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id_animal", "id_lote", "nombre", "especie", "raza", "genero", "fecha_nacimiento", "peso_actual", "estado", "fecha_registro" FROM public."animal" ORDER BY "id_animal" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:31 [http-nio-8081-exec-9] INFO  c.p.api.controller.CrudController - GET /api/usuarios page=0 size=10 q=null
+2026-11-29 22:22:31 [http-nio-8081-exec-9] INFO  c.porcicola.api.service.CrudService - Listando usuarios - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:31 [http-nio-8081-exec-9] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "nombre", "email", "rol_id", "rol_nombre", "telefono", "cargo", "estado", "ultimo_acceso", "created_at" FROM public."usuarios" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:31 [http-nio-8081-exec-6] INFO  c.p.api.controller.CrudController - GET /api/historial-permisos page=0 size=10 q=null
+2026-11-29 22:22:31 [http-nio-8081-exec-6] INFO  c.porcicola.api.service.CrudService - Listando historial-permisos - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:31 [http-nio-8081-exec-6] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "rol_id", "usuario_id", "permisos_anterior"::text AS "permisos_anterior", "permisos_nuevo"::text AS "permisos_nuevo", "fecha_modificacion" FROM public."historial_permisos" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:32 [http-nio-8081-exec-8] INFO  c.p.api.controller.CrudController - GET /api/inventario page=0 size=10 q=null
+2026-11-29 22:22:32 [http-nio-8081-exec-8] INFO  c.porcicola.api.service.CrudService - Listando inventario - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:32 [http-nio-8081-exec-8] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "nombre", "raza", "sexo", "fecha_nacimiento", "peso", "estado", "ubicacion", "estado_reproductivo", "estado_reproductivo_id", "padre", "madre", "fecha_ingreso", "observaciones", "created_at", "updated_at" FROM public."inventario" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:32 [http-nio-8081-exec-8] ERROR c.p.a.e.GlobalExceptionHandler - Error interno: PreparedStatementCallback; bad SQL grammar [SELECT "id", "nombre", "raza", "sexo", "fecha_nacimiento", "peso", "estado", "ubicacion", "estado_reproductivo", "estado_reproductivo_id", "padre", "madre", "fecha_ingreso", "observaciones", "created_at", "updated_at" FROM public."inventario" ORDER BY "id" LIMIT ? OFFSET ?]
+org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [SELECT "id", "nombre", "raza", "sexo", "fecha_nacimiento", "peso", "estado", "ubicacion", "estado_reproductivo", "estado_reproductivo_id", "padre", "madre", "fecha_ingreso", "observaciones", "created_at", "updated_at" FROM public."inventario" ORDER BY "id" LIMIT ? OFFSET ?]
+	at org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:134)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:102)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:111)
+	at org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1550)
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:689)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:732)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:757)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:825)
+	at com.porcicola.api.repository.CrudRepository.findAll(CrudRepository.java:46)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:135)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:738)
+	at com.porcicola.api.repository.CrudRepository$$SpringCGLIB$$0.findAll(<generated>)
+	at com.porcicola.api.service.CrudService.listar(CrudService.java:59)
+	at com.porcicola.api.controller.CrudController.listar(CrudController.java:61)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:938)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:857)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1001)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:890)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:872)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:164)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:347)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:411)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1308)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2202)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:947)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: org.postgresql.util.PSQLException: ERROR: no existe la columna «estado_reproductivo»
+  Position: 91
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2993)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2656)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:446)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:140)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.springframework.jdbc.core.JdbcTemplate.lambda$query$0(JdbcTemplate.java:738)
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:670)
+	... 58 common frames omitted
+2026-11-29 22:22:36 [http-nio-8081-exec-3] INFO  c.p.api.controller.CrudController - GET /api/animal page=0 size=10 q=null
+2026-11-29 22:22:36 [http-nio-8081-exec-3] INFO  c.porcicola.api.service.CrudService - Listando animal - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:36 [http-nio-8081-exec-3] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id_animal", "id_lote", "nombre", "especie", "raza", "genero", "fecha_nacimiento", "peso_actual", "estado", "fecha_registro" FROM public."animal" ORDER BY "id_animal" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:39 [http-nio-8081-exec-10] INFO  c.p.api.controller.CrudController - GET /api/inventario page=0 size=10 q=null
+2026-11-29 22:22:39 [http-nio-8081-exec-10] INFO  c.porcicola.api.service.CrudService - Listando inventario - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:39 [http-nio-8081-exec-10] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "nombre", "raza", "sexo", "fecha_nacimiento", "peso", "estado", "ubicacion", "estado_reproductivo", "estado_reproductivo_id", "padre", "madre", "fecha_ingreso", "observaciones", "created_at", "updated_at" FROM public."inventario" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:39 [http-nio-8081-exec-10] ERROR c.p.a.e.GlobalExceptionHandler - Error interno: PreparedStatementCallback; bad SQL grammar [SELECT "id", "nombre", "raza", "sexo", "fecha_nacimiento", "peso", "estado", "ubicacion", "estado_reproductivo", "estado_reproductivo_id", "padre", "madre", "fecha_ingreso", "observaciones", "created_at", "updated_at" FROM public."inventario" ORDER BY "id" LIMIT ? OFFSET ?]
+org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [SELECT "id", "nombre", "raza", "sexo", "fecha_nacimiento", "peso", "estado", "ubicacion", "estado_reproductivo", "estado_reproductivo_id", "padre", "madre", "fecha_ingreso", "observaciones", "created_at", "updated_at" FROM public."inventario" ORDER BY "id" LIMIT ? OFFSET ?]
+	at org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:134)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:102)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:111)
+	at org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1550)
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:689)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:732)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:757)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:825)
+	at com.porcicola.api.repository.CrudRepository.findAll(CrudRepository.java:46)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:135)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:738)
+	at com.porcicola.api.repository.CrudRepository$$SpringCGLIB$$0.findAll(<generated>)
+	at com.porcicola.api.service.CrudService.listar(CrudService.java:59)
+	at com.porcicola.api.controller.CrudController.listar(CrudController.java:61)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:938)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:857)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1001)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:890)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:872)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:164)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:347)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:411)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1308)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2202)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:947)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: org.postgresql.util.PSQLException: ERROR: no existe la columna «estado_reproductivo»
+  Position: 91
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2993)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2656)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:446)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:140)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.springframework.jdbc.core.JdbcTemplate.lambda$query$0(JdbcTemplate.java:738)
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:670)
+	... 58 common frames omitted
+2026-11-29 22:22:39 [http-nio-8081-exec-1] INFO  c.p.api.controller.CrudController - GET /api/historial-pesos page=0 size=10 q=null
+2026-11-29 22:22:39 [http-nio-8081-exec-1] INFO  c.porcicola.api.service.CrudService - Listando historial-pesos - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:39 [http-nio-8081-exec-1] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "animal_id", "peso", "fecha_registro", "created_at", "updated_at" FROM public."historial_pesos" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:40 [http-nio-8081-exec-4] INFO  c.p.api.controller.CrudController - GET /api/estados-reproductivos page=0 size=10 q=null
+2026-11-29 22:22:40 [http-nio-8081-exec-4] INFO  c.porcicola.api.service.CrudService - Listando estados-reproductivos - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:40 [http-nio-8081-exec-4] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "nombre", "descripcion", "activo" FROM public."estados_reproductivos" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:40 [http-nio-8081-exec-2] INFO  c.p.api.controller.CrudController - GET /api/tipos-evento page=0 size=10 q=null
+2026-11-29 22:22:40 [http-nio-8081-exec-2] INFO  c.porcicola.api.service.CrudService - Listando tipos-evento - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:40 [http-nio-8081-exec-2] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "nombre" FROM public."tipos_evento" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:41 [http-nio-8081-exec-5] INFO  c.p.api.controller.CrudController - GET /api/reproductividad page=0 size=10 q=null
+2026-11-29 22:22:41 [http-nio-8081-exec-5] INFO  c.porcicola.api.service.CrudService - Listando reproductividad - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:41 [http-nio-8081-exec-5] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "animal_id", "tipo_evento_id", "fecha", "descripcion", "resultado", "proximo_evento", "created_at", "updated_at" FROM public."reproductividad" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:41 [http-nio-8081-exec-9] INFO  c.p.api.controller.CrudController - GET /api/tratamientos page=0 size=10 q=null
+2026-11-29 22:22:41 [http-nio-8081-exec-9] INFO  c.porcicola.api.service.CrudService - Listando tratamientos - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:41 [http-nio-8081-exec-9] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "animal_id", "tipo", "medicamento", "dosis", "veterinario", "fecha_aplicacion", "proxima_fecha", "estado", "updated_by", "created_at", "updated_at" FROM public."tratamientos" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:41 [http-nio-8081-exec-9] ERROR c.p.a.e.GlobalExceptionHandler - Error interno: PreparedStatementCallback; bad SQL grammar [SELECT "id", "animal_id", "tipo", "medicamento", "dosis", "veterinario", "fecha_aplicacion", "proxima_fecha", "estado", "updated_by", "created_at", "updated_at" FROM public."tratamientos" ORDER BY "id" LIMIT ? OFFSET ?]
+org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [SELECT "id", "animal_id", "tipo", "medicamento", "dosis", "veterinario", "fecha_aplicacion", "proxima_fecha", "estado", "updated_by", "created_at", "updated_at" FROM public."tratamientos" ORDER BY "id" LIMIT ? OFFSET ?]
+	at org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:134)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:102)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:111)
+	at org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1550)
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:689)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:732)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:757)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:825)
+	at com.porcicola.api.repository.CrudRepository.findAll(CrudRepository.java:46)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:135)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:738)
+	at com.porcicola.api.repository.CrudRepository$$SpringCGLIB$$0.findAll(<generated>)
+	at com.porcicola.api.service.CrudService.listar(CrudService.java:59)
+	at com.porcicola.api.controller.CrudController.listar(CrudController.java:61)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:938)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:857)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1001)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:890)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:872)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:164)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:347)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:411)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1308)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2202)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:947)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: org.postgresql.util.PSQLException: ERROR: no existe la columna «updated_by»
+  Hint: Probablemente quiera hacer referencia a la columna «tratamientos.updated_at».
+  Position: 121
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2993)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2656)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:446)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:140)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.springframework.jdbc.core.JdbcTemplate.lambda$query$0(JdbcTemplate.java:738)
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:670)
+	... 58 common frames omitted
+2026-11-29 22:22:43 [http-nio-8081-exec-6] INFO  c.p.api.controller.CrudController - GET /api/dietas page=0 size=10 q=null
+2026-11-29 22:22:43 [http-nio-8081-exec-6] INFO  c.porcicola.api.service.CrudService - Listando dietas - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:43 [http-nio-8081-exec-6] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "animal_id", "animal_nombre", "alimento", "cantidad_manana", "cantidad_tarde", "estado", "created_at", "updated_at" FROM public."dietas" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:43 [http-nio-8081-exec-7] INFO  c.p.api.controller.CrudController - GET /api/tratamientos page=0 size=10 q=null
+2026-11-29 22:22:43 [http-nio-8081-exec-7] INFO  c.porcicola.api.service.CrudService - Listando tratamientos - página 0, tamaño 10, búsqueda 'null'
+2026-11-29 22:22:43 [http-nio-8081-exec-7] DEBUG c.p.api.repository.CrudRepository - SQL: SELECT "id", "animal_id", "tipo", "medicamento", "dosis", "veterinario", "fecha_aplicacion", "proxima_fecha", "estado", "updated_by", "created_at", "updated_at" FROM public."tratamientos" ORDER BY "id" LIMIT ? OFFSET ? | args=[10, 0]
+2026-11-29 22:22:43 [http-nio-8081-exec-7] ERROR c.p.a.e.GlobalExceptionHandler - Error interno: PreparedStatementCallback; bad SQL grammar [SELECT "id", "animal_id", "tipo", "medicamento", "dosis", "veterinario", "fecha_aplicacion", "proxima_fecha", "estado", "updated_by", "created_at", "updated_at" FROM public."tratamientos" ORDER BY "id" LIMIT ? OFFSET ?]
+org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [SELECT "id", "animal_id", "tipo", "medicamento", "dosis", "veterinario", "fecha_aplicacion", "proxima_fecha", "estado", "updated_by", "created_at", "updated_at" FROM public."tratamientos" ORDER BY "id" LIMIT ? OFFSET ?]
+	at org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:134)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:102)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:111)
+	at org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1550)
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:689)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:732)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:757)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:825)
+	at com.porcicola.api.repository.CrudRepository.findAll(CrudRepository.java:46)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:135)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:738)
+	at com.porcicola.api.repository.CrudRepository$$SpringCGLIB$$0.findAll(<generated>)
+	at com.porcicola.api.service.CrudService.listar(CrudService.java:59)
+	at com.porcicola.api.controller.CrudController.listar(CrudController.java:61)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:938)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:857)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1001)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:890)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:872)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:164)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:347)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:411)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1308)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2202)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:947)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: org.postgresql.util.PSQLException: ERROR: no existe la columna «updated_by»
+  Hint: Probablemente quiera hacer referencia a la columna «tratamientos.updated_at».
+  Position: 121
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2993)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2656)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:446)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:140)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.springframework.jdbc.core.JdbcTemplate.lambda$query$0(JdbcTemplate.java:738)
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:670)
+	... 58 common frames omitted

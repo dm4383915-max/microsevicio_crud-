@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Porcícola — Gestión</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-brand">
+        <span class="header-icon">🐖</span>
+        <div>
+          <h1>Porcícola</h1>
+          <p>Sistema de Gestión (CRUD completo)</p>
+        </div>
+      </div>
+      <div class="header-status">
+        <span class="status-dot" id="statusDot"></span>
+        <span class="status-label" id="statusLabel">Conectando…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-container">
+
+    <!-- Selector de tabla -->
+    <nav class="card tabs" id="tabs"></nav>
+
+    <div id="toast" class="toast hidden"></div>
+
+    <section class="card">
+      <div class="section-header">
+        <h2 class="section-title" id="tituloTabla">—</h2>
+        <div class="toolbar-inline">
+          <input type="search" id="busqueda" class="input-field search-field" placeholder="Buscar…" />
+          <select id="pageSize" class="select-field" title="Registros por página">
+            <option value="5">5</option>
+            <option value="10" selected>10</option>
+            <option value="20">20</option>
+            <option value="50">50</option>
+          </select>
+          <button class="btn btn-secondary" id="btnRecargar" title="Recargar">&#8635;</button>
+          <button class="btn btn-success" id="btnNuevo">&#10010; Nuevo</button>
+        </div>
+      </div>
+
+      <div id="spinner" class="spinner-wrap hidden">
+        <div class="spinner"></div>
+        <p>Cargando registros…</p>
+      </div>
+
+      <div class="table-wrap" id="tableWrap" style="display:none;">
+        <table class="data-table">
+          <thead id="tableHead"></thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+
+      <div id="emptyState" class="empty-state hidden">
+        <div class="empty-icon">🐖</div>
+        <p>No se encontraron registros.</p>
+      </div>
+
+      <div class="pagination" id="pagination" style="display:none;">
+        <div class="pag-info"><span id="pagInfo"></span></div>
+        <div class="pag-controls">
+          <button class="btn-pag" id="btnPrimera"   title="Primera">&#171;</button>
+          <button class="btn-pag" id="btnAnterior"  title="Anterior">&#8249;</button>
+          <span class="pag-actual" id="pagActual"></span>
+          <button class="btn-pag" id="btnSiguiente" title="Siguiente">&#8250;</button>
+          <button class="btn-pag" id="btnUltima"    title="Última">&#187;</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal crear / editar -->
+  <div id="formModalOverlay" class="modal-overlay hidden">
+    <div class="modal-box modal-form-box">
+      <div class="modal-header-row">
+        <h3 class="modal-title" id="formModalTitle"></h3>
+        <button class="btn-close" id="btnCerrarForm" title="Cerrar">&#x2715;</button>
+      </div>
+      <form id="registroForm">
+        <div class="form-grid" id="formCampos"></div>
+        <div class="modal-actions" style="margin-top: 20px;">
+          <button type="button" class="btn btn-secondary" id="btnCancelarForm">Cancelar</button>
+          <button type="submit" class="btn btn-primary" id="btnGuardar">&#10004; Guardar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal confirmar eliminación -->
+  <div id="modalOverlay" class="modal-overlay hidden">
+    <div class="modal-box">
+      <div class="modal-icon">&#9888;</div>
+      <h3 class="modal-title">Confirmar eliminación</h3>
+      <p class="modal-body" id="modalBody"></p>
+      <div class="modal-actions">
+        <button class="btn btn-secondary" id="btnCancelarEliminar">Cancelar</button>
+        <button class="btn btn-danger" id="btnConfirmarEliminar">Eliminar</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <span>Porcícola &nbsp;·&nbsp; API REST: <code>http://localhost:8081/api/{recurso}</code></span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
